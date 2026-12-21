@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "killmark",
+  "version": "1.1.0",
+  "name": "KillMark",
+  "description": "Renders a vivid red KillMark circle (optional arrow) at the location where a player dies, with in-game options for duration, scale, saturation, opacity, flashing, sounds, lightning and more. Open settings with K. Author: IMsbDEV | t.me/IMsbDEV",
+  "authors": [
+    "IMsbDEV"
+  ],
+  "contact": {
+    "homepage": "https://t.me/IMsbDEV"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.imsbdev.killmark.KillMarkClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
